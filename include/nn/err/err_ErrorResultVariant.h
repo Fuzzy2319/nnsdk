@@ -6,7 +6,7 @@
 namespace nn::err {
 class ErrorResultVariant {
 public:
-    enum class State : std::uint32_t {
+    enum class State : uint32_t {
         Undefined,
         Result,
         ErrorCode,

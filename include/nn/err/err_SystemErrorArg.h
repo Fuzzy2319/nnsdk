@@ -21,14 +21,14 @@ public:
     void GetStartupParam() const;
 
 private:
-    std::int8_t _0 = 1;
-    std::int8_t _1 = 0;
-    std::int8_t _2 = 0;
-    std::int8_t _3 = 0;
-    std::int8_t _4 = 0;
-    std::int8_t _5 = 0;
-    std::int8_t _6 = 0;
-    std::int8_t _7 = 0;
+    int8_t _0 = 1;
+    int8_t _1 = 0;
+    int8_t _2 = 0;
+    int8_t _3 = 0;
+    int8_t _4 = 0;
+    int8_t _5 = 0;
+    int8_t _6 = 0;
+    int8_t _7 = 0;
     ErrorCode m_ErrorCode;
     settings::LanguageCode m_LanguageCode;
     char m_DialogMessage[2048];

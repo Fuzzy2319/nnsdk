@@ -54,7 +54,7 @@ struct FirmwareVersion {
 };
 
 struct RegionCode {
-    std::int32_t code;
+    int32_t code;
 };
 
 Result GetFirmwareVersion(FirmwareVersion*);

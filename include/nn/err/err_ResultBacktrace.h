@@ -5,7 +5,7 @@
 namespace nn::err {
 class ResultBacktrace {
 public:
-    static void Make(ResultBacktrace* outBackTrace, const Result*, std::int32_t);
+    static void Make(ResultBacktrace* outBackTrace, const Result*, int32_t);
 
 private:
     // TODO

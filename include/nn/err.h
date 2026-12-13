@@ -15,13 +15,13 @@ class EulaData;                       // TODO
 class ErrorViewerJumpDestination {};  // TODO
 
 ErrorCode ConvertResultToErrorCode(const Result& result);
-bool CreateErrorViewerStartupParamForRecordedError(void*, std::uint64_t*, std::uint64_t,
-                                                   const char*, const char*, time::PosixTime);
+bool CreateErrorViewerStartupParamForRecordedError(void*, uint64_t*, uint64_t, const char*,
+                                                   const char*, time::PosixTime);
 void ExecuteJump(ErrorViewerJumpDestination destination);
-void GetErrorCodeString(char* outErrorCodeString, std::size_t errorCodeStrBufferSize,
+void GetErrorCodeString(char* outErrorCodeString, size_t errorCodeStrBufferSize,
                         ErrorCode errorCode);
 void* GetErrorMessageDatabaseVersion(ErrorMessageDatabaseVersion* outVersion);
-ErrorCode MakeErrorCode(std::uint32_t category, std::uint32_t number);
+ErrorCode MakeErrorCode(uint32_t category, uint32_t number);
 void ShowApplicationError(const ApplicationErrorArg& arg);
 void ShowError(Result result);
 void ShowError(ErrorCode errorCode);
@@ -29,7 +29,7 @@ void ShowError(const ErrorResultVariant& errorResultVariant);
 void ShowError(Result result, ResultBacktrace& backtrace);
 void ShowErrorRecord(Result result, time::PosixTime timestamp);
 void ShowErrorRecord(ErrorCode errorCode, time::PosixTime timestamp);
-void ShowErrorRecord(const void*, std::uint64_t);
+void ShowErrorRecord(const void*, uint64_t);
 void ShowErrorWithoutJump(Result result);
 void ShowErrorWithoutJump(ErrorCode errorCode);
 void ShowEula(settings::system::RegionCode regionCode);

@@ -1,5 +1,6 @@
 #pragma once
 
+#include <cstddef>
 #include <nn/err/err_ApplicationErrorArg.h>
 #include <nn/err/err_ErrorCode.h>
 #include <nn/err/err_ErrorMessageDatabaseVersion.h>
@@ -18,7 +19,7 @@ ErrorCode ConvertResultToErrorCode(const Result& result);
 bool CreateErrorViewerStartupParamForRecordedError(void*, uint64_t*, uint64_t, const char*,
                                                    const char*, time::PosixTime);
 void ExecuteJump(ErrorViewerJumpDestination destination);
-void GetErrorCodeString(char* outErrorCodeString, std::size_t errorCodeStrBufferSize,
+void GetErrorCodeString(char* outErrorCodeString, size_t errorCodeStrBufferSize,
                         ErrorCode errorCode);
 void* GetErrorMessageDatabaseVersion(ErrorMessageDatabaseVersion* outVersion);
 ErrorCode MakeErrorCode(uint32_t category, uint32_t number);

@@ -1,6 +1,7 @@
 #pragma once
 
 #include <nn/fs/fs_Types.h>
+#include <nn/ncm/ncm_SystemDataId.h>
 #include <nn/nn_Result.h>
 
 namespace nn::fs {
@@ -12,6 +13,7 @@ namespace nn::fs {
 bool MountSdCardForDebug(const char* mount);
 
 Result MountSdCard(const char* mountPoint);
+Result MountSystemData(const char* mountPoint, ncm::SystemDataId id);
 bool IsSdCardInserted();
 Result FormatSdCard();
 Result FormatSdCardDryRun();

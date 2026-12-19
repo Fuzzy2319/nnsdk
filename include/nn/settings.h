@@ -53,6 +53,10 @@ struct FirmwareVersion {
     }
 };
 
+struct RegionCode {
+    int32_t code;
+};
+
 Result GetFirmwareVersion(FirmwareVersion*);
 }  // namespace system
 
